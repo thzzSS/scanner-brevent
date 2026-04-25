@@ -1,0 +1,21 @@
+
+
+>  Métodos de usar,abaixa o brevent parea ele,abaixa o arquivo .sh
+> E executa o comando.
+
+thz.sh (Free fire max)
+
+`sh /sdcard/Download/thz.sh`
+
+thz1.sh (Free fire normal)
+
+`sh /sdcard/Download/thz1.sh`
+
+thz SS
+
+https://www.mediafire.com/file/tx33yycm8kyzqtw/thz.sh/file
+
+thz1 SS
+
+https://www.mediafire.com/file/mlz0agycunnemvg/thz1.sh/file
+
